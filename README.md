@@ -44,7 +44,6 @@ stack: [Python, PyTorch, PostgreSQL, HTML, CSS]
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-youngstartuper-181717?style=for-the-badge&logo=github)](https://github.com/youngstartuper)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 <img src="./assets/footer.svg" alt="" width="100%" />
 
