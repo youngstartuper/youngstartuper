@@ -16,10 +16,11 @@ age: 14
 location: Berlin, Germany
 focus: Deep Learning from scratch, Computer Vision & Algorithms
 languages: [Kazakh, Russian, English, German]
-stack: [Python, PyTorch, PostgreSQL, HTML, CSS]
+stack: [Python, PyTorch, C++, PostgreSQL, HTML, CSS]
 ```
 
 - Building neural networks from scratch in **PyTorch** (autograd, CNNs, character-level MLPs).
+- Learning **C++** for algorithms, low-level systems, and embedded hardware.
 - Working with relational databases (**PostgreSQL**) and web fundamentals (**HTML / CSS**).
 - Multilingual communication across **KZ / RU / EN / DE**.
 
@@ -27,7 +28,7 @@ stack: [Python, PyTorch, PostgreSQL, HTML, CSS]
 
 <div align="center">
 
-![Tech Stack](https://skillicons.dev/icons?i=python,pytorch,postgres,html,css,git,github,vscode&theme=dark)
+![Tech Stack](https://skillicons.dev/icons?i=python,cpp,pytorch,postgres,html,css,git,github,vscode&theme=dark)
 
 </div>
 
